@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Application developers",
+      "description": "Find topics and subscribe applications to them.",
+      "skills": ["eem-discover", "eem-signup"]
+    },
+    {
+      "title": "Topic owners",
+      "description": "Register a cluster's topics and publish them to the catalog.",
+      "skills": ["eem-document", "eem-share"]
+    }
+  ]
+}
